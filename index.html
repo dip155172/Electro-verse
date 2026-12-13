@@ -76,7 +76,7 @@
       </nav>
 
       <div class="flex items-center gap-2 shrink-0">
-        <button id="btn-seller-mode" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium bg-surface-800 hover:bg-surface-700 text-slate-200 border border-white/10 transition-colors">
+        <button id="btn-seller-mode" type="button" class="hidden items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium bg-surface-800 hover:bg-surface-700 text-slate-200 border border-white/10 transition-colors">
           <i data-lucide="sliders-horizontal" class="w-4 h-4 text-cyan-400"></i>
           <span class="hidden sm:inline">Seller Setup</span>
         </button>
@@ -117,7 +117,7 @@
             <i data-lucide="layers" class="w-4 h-4"></i>
             <span>Browse Live Stock</span>
           </a>
-          <a id="hero-fb-link" href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-surface-800/90 hover:bg-surface-700 text-white font-semibold text-sm border border-white/15 transition-colors">
+          <a id="hero-fb-link" href="https://www.facebook.com/share/1ApRPD6Fed/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-surface-800/90 hover:bg-surface-700 text-white font-semibold text-sm border border-white/15 transition-colors">
             <i data-lucide="message-circle" class="w-4 h-4 text-cyan-400"></i>
             <span>Message Our Page</span>
           </a>
@@ -260,22 +260,22 @@
       <div>
         <div class="flex items-center gap-2">
           <span id="footer-store-name" class="text-lg font-bold text-white">Electro Verse</span>
-          <span class="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-400 text-[11px] font-semibold">Verified Seller</span>
+          <span id="verified-badge-trigger" class="px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-400 text-[11px] font-semibold select-none cursor-default">Verified Seller</span>
         </div>
         <p class="text-sm text-slate-400 mt-1">
           Location: <span id="footer-location" class="text-slate-200">Tangail, Bangladesh</span> • Phone / WhatsApp: <span id="footer-phone" class="text-slate-200 font-mono">01700-000000</span>
         </p>
         <p class="text-xs text-slate-500 mt-2">
-          Tip: Click <strong class="text-slate-300">Seller Setup</strong> in the top bar to add your own Facebook Page link, phone number, and parts.
+          100% Tested Used PC Hardware • Cash on Delivery &amp; Courier Across Bangladesh
         </p>
       </div>
 
       <div class="flex flex-wrap items-center gap-3">
-        <a id="footer-fb-btn" href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#1877F2] hover:bg-[#166FE5] text-white text-sm font-semibold transition-colors">
+        <a id="footer-fb-btn" href="https://www.facebook.com/share/1ApRPD6Fed/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#1877F2] hover:bg-[#166FE5] text-white text-sm font-semibold transition-colors">
           <i data-lucide="facebook" class="w-4 h-4"></i>
           <span>Visit Facebook Page</span>
         </a>
-        <button id="btn-footer-seller" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface-800 hover:bg-surface-700 text-slate-200 text-sm font-medium border border-white/10 transition-colors">
+        <button id="btn-footer-seller" type="button" class="hidden items-center gap-2 px-4 py-2.5 rounded-xl bg-surface-800 hover:bg-surface-700 text-slate-200 text-sm font-medium border border-white/10 transition-colors">
           <i data-lucide="plus-circle" class="w-4 h-4 text-emerald-400"></i>
           <span>Add New Part</span>
         </button>
@@ -409,7 +409,7 @@
               <i data-lucide="copy" class="w-3.5 h-3.5"></i>
               <span>Copy Order Summary</span>
             </button>
-            <a id="receipt-fb-link" href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-[#1877F2] hover:bg-[#166FE5] text-white font-semibold text-xs inline-flex items-center justify-center gap-1.5">
+            <a id="receipt-fb-link" href="https://www.facebook.com/share/1ApRPD6Fed/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-[#1877F2] hover:bg-[#166FE5] text-white font-semibold text-xs inline-flex items-center justify-center gap-1.5">
               <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
               <span>Open Page Inbox</span>
             </a>
@@ -576,7 +576,7 @@
     const DEFAULT_STORE = {
       name: "Electro Verse",
       tagline: "Tested Used PC Parts",
-      fbUrl: "https://facebook.com",
+      fbUrl: "https://www.facebook.com/share/1ApRPD6Fed/?mibextid=wwXIfr",
       phone: "01700-000000",
       location: "Tangail, Bangladesh"
     };
@@ -759,7 +759,7 @@
       document.getElementById("hero-location-badge").textContent = `Ready Stock • ${storeConfig.location} & All Bangladesh`;
       document.getElementById("footer-fb-btn").href = storeConfig.fbUrl;
       document.getElementById("receipt-fb-link").href = storeConfig.fbUrl;
-      if (storeConfig.fbUrl && storeConfig.fbUrl !== "https://facebook.com") {
+      if (storeConfig.fbUrl) {
         document.getElementById("hero-fb-link").href = storeConfig.fbUrl;
         document.getElementById("hero-fb-link").target = "_blank";
         document.getElementById("hero-fb-link").rel = "noopener noreferrer";
@@ -1133,9 +1133,41 @@
       renderProducts();
     }
 
+    function enableSellerModeUI() {
+      const topBtn = document.getElementById("btn-seller-mode");
+      const footerBtn = document.getElementById("btn-footer-seller");
+      if (topBtn) {
+        topBtn.classList.remove("hidden");
+        topBtn.classList.add("inline-flex");
+      }
+      if (footerBtn) {
+        footerBtn.classList.remove("hidden");
+        footerBtn.classList.add("inline-flex");
+      }
+    }
+
     // Event Listeners
     document.addEventListener("DOMContentLoaded", () => {
       loadSavedState();
+      try {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get("admin") === "1") {
+          enableSellerModeUI();
+        }
+      } catch (e) {}
+
+      let badgeTaps = 0;
+      const badgeEl = document.getElementById("verified-badge-trigger");
+      if (badgeEl) {
+        badgeEl.addEventListener("click", () => {
+          badgeTaps += 1;
+          if (badgeTaps >= 3) {
+            enableSellerModeUI();
+            openSellerModal("info");
+            badgeTaps = 0;
+          }
+        });
+      }
       renderStoreInfo();
       renderCategories();
       renderProducts();
